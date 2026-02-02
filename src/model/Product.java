@@ -27,7 +27,7 @@ public class Product {
 
     @Override
     public String toString() {
-        String str = "[%s] - %s";
+        String str = "[%d] - %s";
         return String.format(str, price, name);
     }
 }
